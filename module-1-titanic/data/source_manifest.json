@@ -1,0 +1,14 @@
+[
+  {
+    "file": "test.csv",
+    "rows": 418,
+    "columns": 11,
+    "sha256": "56023b9948236f3c7a1c9448fcf418b283e109ef177fa8c7e069158dd7dd52b2"
+  },
+  {
+    "file": "train.csv",
+    "rows": 891,
+    "columns": 12,
+    "sha256": "7d118fef8b6ccf7f81111877bc388536f7b1e498a655e3d649d19aaa010e9f6f"
+  }
+]

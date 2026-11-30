@@ -1,0 +1,13 @@
+[
+  "Pclass",
+  "Sex",
+  "Age",
+  "SibSp",
+  "Parch",
+  "Fare",
+  "Embarked",
+  "FamilySize",
+  "IsAlone",
+  "Title",
+  "HasCabin"
+]
