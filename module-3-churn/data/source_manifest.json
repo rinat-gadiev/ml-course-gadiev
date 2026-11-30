@@ -1,0 +1,8 @@
+[
+  {
+    "file": "telco_churn.csv",
+    "rows": 7043,
+    "columns": 21,
+    "sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91"
+  }
+]
