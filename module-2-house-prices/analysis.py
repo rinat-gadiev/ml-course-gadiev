@@ -183,3 +183,5 @@ def verify_github_model():
     remote = joblib.load(BytesIO(urlopen(url,timeout=30).read()))
     np.testing.assert_allclose(before, remote.predict(sample))
     return 'GitHub: прогнозы совпали на пяти объектах.'
+
+print(verify_github_model())

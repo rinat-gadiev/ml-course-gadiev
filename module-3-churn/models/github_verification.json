@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-06",
+  "url": "https://raw.githubusercontent.com/rinat-gadiev/ml-course-gadiev/main/module-3-churn/models/best_model.pkl",
+  "sha256": "07d9ed71bd0201208f46c9fe4bb3f4d0c2b9645814031c7cf6f0af6ca884b43f",
+  "identical_bytes": true,
+  "holdout_index": [
+    437,
+    2280,
+    2235,
+    4460,
+    3761
+  ],
+  "predictions_match": true,
+  "local_predictions": [
+    0,
+    1,
+    0,
+    1,
+    0
+  ],
+  "remote_predictions": [
+    0,
+    1,
+    0,
+    1,
+    0
+  ]
+}

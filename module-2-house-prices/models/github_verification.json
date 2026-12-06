@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-06",
+  "url": "https://raw.githubusercontent.com/rinat-gadiev/ml-course-gadiev/main/module-2-house-prices/models/best_model.pkl",
+  "sha256": "f52f07131b4dce481e65ffdfbfc45fb8d0db5cf9b20352e190fe1766eadd4307",
+  "identical_bytes": true,
+  "holdout_index": [
+    892,
+    1105,
+    413,
+    522,
+    1036
+  ],
+  "predictions_match": true,
+  "local_predictions": [
+    11.907446911179111,
+    12.696190356475581,
+    11.520585131359569,
+    11.944548713307105,
+    12.633964548152653
+  ],
+  "remote_predictions": [
+    11.907446911179111,
+    12.696190356475581,
+    11.520585131359569,
+    11.944548713307105,
+    12.633964548152653
+  ]
+}

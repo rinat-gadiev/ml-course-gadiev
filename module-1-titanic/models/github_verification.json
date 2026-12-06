@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-06",
+  "url": "https://raw.githubusercontent.com/rinat-gadiev/ml-course-gadiev/main/module-1-titanic/models/best_model.pkl",
+  "sha256": "978fd8894461151dd6654657722810284da672bfbe623e98d3cc3f22c5ce5ccd",
+  "identical_bytes": true,
+  "holdout_index": [
+    565,
+    160,
+    553,
+    860,
+    241
+  ],
+  "predictions_match": true,
+  "local_predictions": [
+    0,
+    0,
+    0,
+    0,
+    1
+  ],
+  "remote_predictions": [
+    0,
+    0,
+    0,
+    0,
+    1
+  ]
+}

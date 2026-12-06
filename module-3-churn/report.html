@@ -9077,6 +9077,8 @@ Name: Доля, dtype: float64</pre>
     <span class="n">remote</span> <span class="o">=</span> <span class="n">joblib</span><span class="o">.</span><span class="n">load</span><span class="p">(</span><span class="n">BytesIO</span><span class="p">(</span><span class="n">urlopen</span><span class="p">(</span><span class="n">url</span><span class="p">,</span><span class="n">timeout</span><span class="o">=</span><span class="mi">30</span><span class="p">)</span><span class="o">.</span><span class="n">read</span><span class="p">()))</span>
     <span class="n">np</span><span class="o">.</span><span class="n">testing</span><span class="o">.</span><span class="n">assert_allclose</span><span class="p">(</span><span class="n">before</span><span class="p">,</span> <span class="n">remote</span><span class="o">.</span><span class="n">predict</span><span class="p">(</span><span class="n">sample</span><span class="p">))</span>
     <span class="k">return</span> <span class="s1">'GitHub: прогнозы совпали на пяти объектах.'</span>
+
+<span class="nb">print</span><span class="p">(</span><span class="n">verify_github_model</span><span class="p">())</span>
 </pre></div>
 </div>
 </div>
@@ -9090,6 +9092,13 @@ Name: Доля, dtype: float64</pre>
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
 <pre>Локальная повторная загрузка: прогнозы совпали на пяти объектах.
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre>GitHub: прогнозы совпали на пяти объектах.
 </pre>
 </div>
 </div>
